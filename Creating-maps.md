@@ -18,9 +18,9 @@
 2. Copy this and paste in the text editor and replace values with your data
 ```ini
 [data]
-name=<Map name>
-id=<Map ID : Suggested [author.mapname]>
-author=<Your name>
+name="Map name"
+id="Map ID : Suggested [author.mapname]"
+author="Your name"
 version=1.0
 ```
 
