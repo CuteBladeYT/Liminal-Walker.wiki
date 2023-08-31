@@ -34,6 +34,31 @@ version=1.0
  node.<br>
 The actual map should be present in 
 ![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/b3eee29a-d62b-425c-b02c-4cca24875a1c)
-5. **ADVANCED:** If you want to script your map just create a built-in script into the root node of your map:<br>
+5. Create a built-in script into the root node of your map:<br>
 ![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/64e32aab-d4e8-419f-80f9-940909dbb262)
-6. You're now ready to create your own maps!
+6. This is how the script should look like from beginning<br>
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/e7926585-22ef-4e13-b241-06cb36617502)
+```gd
+extends Spatial
+
+# The player node
+var player: KinematicBody
+
+# Map nodes
+onready var world_env: WorldEnvironment = self.get_node("world_env")
+onready var sun: DirectionalLight = world_env.get_node("sun")
+onready var lights: Spatial = self.get_node("lights")
+onready var map: Spatial = self.get_node("map")
+
+func main() -> void:
+    pass # Here's your script's main function executed on startup
+```
+7. You're ready to go!
+
+### Interactive map
+1. To make map interactive the game provides player's raycast
+```gd
+var raycast: RayCast = player.action
+```
+2. Example of what you can do with this:<br>
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/19f30c56-3816-4a7b-a6d2-1c3561ec7d3c)
