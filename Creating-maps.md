@@ -37,7 +37,6 @@ The actual map should be present in
 5. Create a built-in script into the root node of your map:<br>
 ![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/64e32aab-d4e8-419f-80f9-940909dbb262)
 6. This is how the script should look like from beginning<br>
-![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/9edf9ff8-b960-4ed1-8634-679c29da3f97)
 ```gd
 extends Spatial
 
