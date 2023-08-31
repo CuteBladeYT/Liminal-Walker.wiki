@@ -1,1 +1,39 @@
-### The tutorial of creating maps
+# The tutorial of creating maps
+
+### Introduction
+1. To begin making your own map you'll have to create a new folder in the `user://maps` directory.<br>
+**`user://maps` on**
+- Windows: `%AppData%\Liminal Walker\maps`
+- Linux: `~/.local/share/Liminal Walker/maps`
+- MacOS: `~/Library/Application Support/Liminal Walker/maps`
+
+2. The name **MUSTN'T** contain:
+- Spaces
+- Special signs [`:` `;` `'` `"` `,` `.` `[` `]` `(` `)` etc.]
+
+3. Inside the new folder create a new file called `data.ini`
+
+### Configuring `data.ini`
+1. Open the file in any text editor (can be windows built-in notepad, Notepad++ or any other text editor)
+2. Copy this and paste in the text editor and replace values with your data
+```ini
+[data]
+name=<Map name>
+id=<Map ID : Suggested [author.mapname]>
+author=<Your name>
+version=1.0
+```
+
+### Creating the scene
+1. Open [Godot engine](https://godotengine.org/), [Version 3.5.1-stable](https://github.com/godotengine/godot/releases/tag/3.5.1-stable) recommended
+2. Create a new project with GLES3 backend
+3. The map structure should look like this<br>
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/dedd44d3-7c23-42ab-b135-b58813974917)
+4. Basically, all the light nodes (`OmniLight` and `SpotLight`) should be inside the
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/769dd85e-592b-499c-a57f-62d6b6440825)
+ node.<br>
+The actual map should be present in 
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/b3eee29a-d62b-425c-b02c-4cca24875a1c)
+5. **ADVANCED:** If you want to script your map just create a built-in script into the root node of your map:<br>
+![image](https://github.com/CuteBladeYT/Liminal-Walker/assets/78739707/64e32aab-d4e8-419f-80f9-940909dbb262)
+6. You're now ready to create your own maps!
